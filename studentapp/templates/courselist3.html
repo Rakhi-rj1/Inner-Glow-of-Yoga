@@ -1,0 +1,48 @@
+{% extends 'template_master.html' %}
+{% load static %}
+
+
+<div id="nav">
+    {% block menu %}
+    <ul>
+        <li><a href="/studenthome/" class="current">Home</a></li>
+        <li><a href="/studenthome/courselist3/">Course List</a></li>
+        <li><a href="/studenthome/batchlist2/">Batches</a></li>
+        <li><a href="/studenthome/yourbatch/">Your Batches</a></li>
+        <li class="last"><a href="/studenthome/logout2/">Logout</a></li>
+    </ul>
+    {% endblock %}
+
+</div>
+
+
+{% block maincontent %}
+<div id="content" style="color: black; font-family: 'Times New Roman', Times, serif; font-size: 20px; font-weight: bold;">
+    <center>
+        <br />
+        <br />
+        <h1> *** COURSE LIST *** </h1>
+        <br />
+        <br />
+        <br />
+        <table>
+            <tr>
+                <th bgcolor="grey">Course Id</th>
+                <th>Course Name</th>
+                <th bgcolor="grey">Duration</th>
+                <th>Fees</th>
+                <th bgcolor="grey">Course Deatil</th>
+            </tr>
+            {% for x in obj %}
+            <tr>
+                <td bgcolor="grey">{{ x.courseid }}</td>
+                <td>{{ x.coursename }}</td>
+                <td bgcolor="grey">{{ x.duration }}</td>
+                <td>{{ x.fees }}</td>
+                <td bgcolor="grey">{{ x.coursedetail }}</td>
+            </tr>
+            {% endfor %}
+        </table>
+    </center>
+</div>
+{% endblock %}

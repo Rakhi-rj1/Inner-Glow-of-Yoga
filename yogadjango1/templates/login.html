@@ -1,0 +1,49 @@
+{% extends 'template_master.html' %}
+{% load static %}
+{% block maincontent %}
+<div id="form" >
+
+    <center > <br>
+        <br><br>
+        
+        <form method="POST" >
+            {% csrf_token %}
+            <table cellspacing="10" cellpadding="10" style="color: black; font-family: 'Times New Roman', Times, serif; font-size: 20px; font-weight: bold;">
+
+                <tr>
+                    <td align="center" colspan="2">
+                        <h1>Login Here!!!</h1>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label>Email</label></td>
+                    <td><input type="email" id="email" name="email" placeholder="Enter email"
+                            onkeyup="return validate()" />
+                        <br /><span id="err2"></span>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label>Password</label></td>
+                    <td><input type="text" id="password" name="password" placeholder="Enter Password"
+                            onkeyup="return validate()" />
+                        <br /><span id="err4"></span>
+                    </td>
+                </tr>
+                <tr>
+                    <td align="center" colspan="2">
+                        <button onclick="return validate()" type="submit">Login</button>
+                    </td>
+                </tr>
+
+            </table>
+
+        </form>
+        <br><br>
+        <div id="div1">
+            {% comment %} <img  src="{% static 'image/yogalogo.jpg' %}" alt="Ankita" style="width: 300px; height: 300px; mix-blend-mode: multiply;"> {% endcomment %}
+            <img  src="{% static 'image/yoga3.jpeg' %}" alt="Ankita" 
+            style="width: 200px; height: 200px; mix-blend-mode: multiply;">
+        </div> 
+    </center>
+</div>
+{% endblock %}

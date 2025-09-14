@@ -1,0 +1,83 @@
+{% extends 'template_master.html'  %}
+{% load static %}
+{% block maincontent %}
+     
+         
+          <center>
+            <form method="POST" >
+               {% csrf_token %}
+            <table id="table1" cellspacing="10" cellpadding="10"  >
+            
+            <tr>
+            <td align="center" colspan="2">
+            <h1 style="font-family:'Times New Roman', Times, serif">Register Here!!!</h1>
+            </td>
+            </tr>
+            
+            <tr>
+            <td><label>Name</label></td>
+            <td><input type="text" id="name" name="name" placeholder="Enter name" onkeyup="return validate()"required  />
+            <br/><span id="err1"></span>
+            </td>
+            </tr>
+            
+            <tr>
+            <td><label>Email</label></td>
+            <td><input type="email" id="email" name="email" placeholder="Enter email" onkeyup="return validate()" required />
+            <br/><span id="err2"></span>
+            </td>
+            </tr>
+            
+            <tr>
+            <td><label>Mobile No.</label></td>
+            <td><input type="text" id="mobileno" name="mobileno" placeholder="Enter mobile number" onkeyup="return validate()" required />
+            <br/><span id="err4"></span>
+            </td>
+            </tr>
+            
+            <tr>
+            <td><label>Date of Brith</label></td>
+            <td><input type="date" id="dateofbirth" name="dateofbirth" onkeyup="return validate()"required  />
+            <br/><span id="err5"></span>
+            </td>
+            </tr>
+            
+            <tr>
+            <td><label>Address</label></td>
+            <td><textarea id="address" name="address" rows="5" cols="30" placeholder="Enter address" onkeyup="return validate()" required ></textarea>
+            <br/><span id="err6">
+            </td>
+            </tr>
+            
+            
+            <tr>
+            <td><label>Gender</label></td>
+            <td>
+            <input type="radio" name="gender" value="male" id="male" onchange="return validate()" /> Male 
+            &nbsp;
+           <input type="radio" name="gender" value="female" id="female" onchange="return validate()"/> Female 
+            <br/><span id="err8"></span>
+            </td>
+            </tr>
+
+            <tr>
+               <td><label>Password</label></td>
+               <td><input type="text" id="password" name="password" placeholder="Enter Password" onkeyup="return validate()" required />
+               <br/><span id="err4"></span>
+               </td>
+               </tr>
+               
+               
+            <tr>
+            <td align="center" colspan="2">
+            <button onclick="return validate()" type="submit " style="background-color:9CCB9D">Register</button>
+            </td>
+            </tr>
+            
+            </table>
+            
+            </form>  
+
+          </center>
+      
+{% endblock %}

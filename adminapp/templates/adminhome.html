@@ -1,0 +1,32 @@
+{% extends 'template_master.html'  %}
+{% load static %}
+
+
+<div id="nav">
+    {% block menu %}
+    <ul>
+        <li><a href="/adminhome/" class="current">Home</a></li>
+        <li><a href="/adminhome/courseentry2/">Add Course</a></li>   
+        <li><a href="/adminhome/courselist1/">Course List</a></li>       
+        <li><a href="/adminhome/addbatch/">Add Batch</a></li> 
+        <li><a href="/adminhome/batchlist1/">New Batch</a></li>
+        <!-- <li><a href="#">Student List</a></li> -->
+        <li class="last"><a href="/adminhome/logout1/">Logout</a></li>
+    </ul>    	
+    {% endblock %}
+    
+</div> 
+
+
+{% block maincontent %}
+<div id="content"  style="font-family: 'Times New Roman', Times, serif; font-size: 20px; font-weight: bold;"><br><br>
+        <center><h1 ><span>Welcome {{ name }} <br>Email - {{ email }}</span></h1></center><br>
+        <b><marquee behavior="alternate" direction="" scrollamount="5" style="font-size: 25px; color: 
+            9CCB9D;">
+        Unleash your inner strength</marquee></b><br>
+        <div id="div1" style="margin-left: 500px;">
+        <img  src="{% static 'image/yoga3.jpeg' %}" alt="Ankita" 
+        style="width: 200px; height: 200px; mix-blend-mode: multiply;"><br><br>
+    </div>           
+{% endblock %}
+

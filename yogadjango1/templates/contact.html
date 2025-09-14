@@ -1,0 +1,102 @@
+{% extends 'template_master.html'  %}
+{% load static %}
+{% block maincontent %}
+
+    <div id="content1" style="color: black; font-family: 'Times New Roman', Times, serif; font-size: 20px; font-weight: bold;">
+       
+        <div id="contactpart1">
+            <br/>
+            <center><h1>Contact US</h1></center>
+        </div>
+        <div id="contactpart2">
+            <div id="contactpart21">
+                <div id="address">
+                    <div id="addressicon">
+                        <center>
+                            <br/>
+                       <br/>
+                       <img src="{% static 'image/addressicon.png'%}" alt="" height="60px" width="60px">
+                    </center>
+                    </div>
+                    <div id="address1">
+                        <br/><br/>
+           <h3>D-9, Nandanvan Society, Navlakha Square, </h3>
+        <h3>    Indore(M.P.), 452001</h3>
+                    </div>
+                </div>
+                <div id="Phone">
+                    <div id="phoneicon">
+                        <center>
+                            <br/>
+                       <br/>
+                       <img src="{% static 'image/phoneicon.jpg'%}" alt="" height="60px" width="60px">
+                    </center>
+                    </div>
+                    <div id="phone1">
+                        <br/><br/>
+                        <br/>
+           <h3>+91 xyz</h3>
+       
+                    </div>
+                </div>
+                <div id="email">
+                    <div id="emailicon">
+                        <center>
+                            <br/>
+                       <br/>
+                       <img src="{% static 'image/emailicon.png'%}" alt="" height="60px" width="60px">
+                    </center>
+                    </div>
+                    <div id="email">
+                        <br/><br/>
+                        <br/>
+           <h3>abc@gmail.com</h3>
+       
+                    </div>
+                </div>
+            </div>
+            <div id="contactpart22">
+                <center>
+                    <br/>
+                    <h3>Enquiry Here</h3>
+                    <form method="POST" action="/enquiry/" >
+                        {% csrf_token %}
+                        <table cellspacing="10" cellpadding="10" >
+                        <tr>
+                        <td><label>Name</label></td>
+                        <td><input type="text" name="tname" id="tname" placeholder="Enter name" />
+                        <br/><span></span>
+                        </td>
+                        </tr>
+                         
+
+                        <tr>
+                        <td><label>Email</label></td>
+                        <td><input type="email" name="temail" id="temail" placeholder="Enter email"  />
+                        <br/><span></span>
+                        </td>
+                        </tr>
+                         
+
+                        <tr>
+                        <td><label>Message</label></td>
+                        <td><input type="text" name="tmessage" id="tmessage" placeholder="Enter your query" />
+                        <br/><span></span>
+                        </td>
+                        </tr>
+                        <tr>
+                            <td align="center" colspan="2">
+                            <button type="submit">Send</button>
+                            </td>
+                            </tr>
+                            <tr>
+                            
+                            </table>
+                        </form>
+                </center>
+            </div>
+        </div>
+
+
+    </div>
+   {% endblock %}

@@ -1,0 +1,549 @@
+{% load static %}
+<html>
+
+<head>
+    <title>INNER GLOW OF YOGA</title>
+    {% comment %} <link rel="icon" href="{% static 'static/image/yoga3.jpeg' %}" type="image/x-icon"> {% endcomment %}
+    <link href="{% static 'static/css/style.css' %}" rel="stylesheet" type="text/css" />
+    <style>
+        *
+    {
+        margin: 0px;
+    }
+    #container
+    {
+        height: 100%;
+        width: 100%;
+        {% comment %} margin:0 8% 0 8%;  {% endcomment %}
+    }
+    #header
+    {
+        height:13%;
+        background-color:#fff;
+    }
+    #headerpart1
+    {
+        height: 100%;
+        width: 20%;
+        float: left;
+        background-color:#fff;
+    }
+    #headerpart1 img
+    {
+        mix-blend-mode: multiply;
+    }
+    #headerpart2
+    {
+        display: inline-block;
+        height: 100%;
+        width: 80%;
+    
+        text-align: center;
+        margin-top: 500px 0px 0px 0px;
+    }
+    #nav
+    {
+        height:8%;
+        background-color:9CCB9D;
+    }
+    #nav ul
+    {
+        list-style: none;
+    }
+    #nav ul li 
+    {
+        display: inline-block;
+        color: white;
+        height: 70%;
+        width: 13%;
+        text-align: center;
+        font-weight: bold;
+        font-size: 20px;
+        padding: 10px 0px 0px 0px;
+        font-family:'Times New Roman', Times, serif
+        
+    }
+    #nav a
+    {
+        text-decoration : none;
+        text-align: center;
+        color: black;
+    }
+    
+    #table1 label
+    {
+        font-family: 'Times New Roman', Times, serif;
+        color:black;
+        font-size:20px;
+        font-weight:bold;
+    }
+    #content
+    {
+        height: 900px;
+        background-color:#fff;
+    }
+    #content1
+    
+    {
+        height: 450px;
+        background-color:#fff;
+    }
+    #about
+    {
+        height: 200px;
+        width: 100%;
+        background-color: #fff;
+    }
+
+    #footer
+    {
+        height:25%;
+    }
+    
+    #footerpart1
+    {
+        height: 100%;
+        width: 50%;
+        background-color: rgb(184, 184, 179);
+        float: left;
+    }
+    #footerpart11
+    {
+        height: 100%;
+        width: 40%;
+        background-color: rgb(184, 184, 179);
+        float: left;
+        margin-left: 119px;
+    }
+    
+    #map
+    {
+        height: 100%;
+        width: 100%;
+    }
+    #footerpart2
+    {
+        height: 100%;
+        width: 50%;
+        float: left;
+    }
+    #footerpart21
+    {
+        height: 100%;
+        width: 40%;
+        float: left;
+    }
+    #ape
+    {
+        font-size: large;
+    }
+    #footerpart2a
+    {
+        height: 60%;
+        background-color: 9CCB9D;
+        color: white;
+    }
+    #footerpart2b
+    {
+        height: 40%;
+        background-color: 9CCB9D;
+    
+    }
+    #footerpart2a1
+    {
+        height: 60%;
+    }
+    #footerpart2b1
+    {
+        height: 40%;
+    
+    }
+    #whatsapp
+    {
+        height: 100%;
+        width: 25%;
+        float: left;
+    }
+    #instagram
+    {
+        height: 100%;
+        width: 25%;
+        float: left;
+    }
+    
+    #facebook
+    {
+        height: 100%;
+        width: 25%;
+        float: left;
+    }
+        
+    #linkedin
+    
+    {
+        height: 100%;
+        width: 25%;
+        float: left;
+    }
+    
+    #form
+    {
+        height: 600px;
+        background-color: #fff;
+    }
+    
+    #box1a
+    {
+        height: 40%;
+        width: 100%;
+    }
+    #box1a h1
+    {
+        padding: 5px 0 0 0;
+    }
+    #box2a
+    {
+        height: 60%;
+        width: 100%;
+    }
+    #ourteam
+    {
+        height:10%;
+        width: 100%;
+        float: left;
+    }
+    {% comment %} #photo
+    {
+        height: 90%;
+        width: 100%;
+        float: left;
+    }
+    #photo1
+    {
+        height:100%;
+        width:33%;
+        float: left;
+    }
+     {% endcomment %}
+    #courses1a
+    {
+        height: 50%;
+        width: 100%;
+    }
+    #courses2a
+    {
+        height: 50%;
+        width: 100%;
+    }
+    #coursephoto
+    {
+        height:80%;
+        width:30%;
+        float: left;
+        box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+        margin: 8px;
+    }
+    #contactpart1
+    {
+        height: 15%;
+        width: 100%;
+    }
+    #contactpart2
+    {
+        height: 85%;
+        width: 100%;
+    }
+    #contactpart21
+    {
+        height: 100%;
+        width: 50%;
+        float: left;
+    }
+    #address
+    {
+        height: 20%;
+    
+    }
+    #addressicon
+    {
+        height: 100%;
+        width: 20%;
+        float: left;
+    }
+    #addressicon img
+    {
+        mix-blend-mode: multiply;
+    }
+    #address1
+    {
+        height: 100%;
+        width: 80%;
+        float: left;
+        
+    }
+    #phone
+    {
+        height: 20%;
+        
+    }
+    #phoneicon
+    {
+        height: 100%;
+        width: 20%;
+        float: left;
+    }
+    #phoneicon img
+    {
+        mix-blend-mode: multiply;
+    }
+    #phone1
+    {
+        height: 100%;
+        width: 80%;
+        float: left;
+        
+    }
+    #email
+    {
+        height: 20%;
+        
+    }
+    #emailicon
+    {
+        height: 100%;
+        width: 20%;
+        float: left;
+    }
+    #emailicon img
+    {
+        mix-blend-mode: multiply;
+    }
+    #email1
+    {
+        height: 100%;
+        width: 80%;
+        float: left;
+        
+    }
+    #contactpart22
+    {
+        height: 85%;
+        width: 40%;
+        box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+        margin: 8px;
+        float: left;
+        margin-left: 30px;
+        margin-top: 20px;
+    }
+    
+    * {box-sizing: border-box;}
+    body {font-family: Verdana, sans-serif;}
+    .mySlides {display: none;}
+    img {vertical-align: middle;}
+    
+    /* Slideshow container */
+    .slideshow-container {
+      max-width: 1000px;
+      position: relative;
+      margin: auto;
+    }
+    
+    /* The dots/bullets/indicators */
+    .dot {
+      height: 15px;
+      width: 15px;
+      margin: 0 2px;
+      background-color: #bbb;
+      border-radius: 50%;
+      display: inline-block;
+      transition: background-color 0.6s ease;
+    }
+    
+    .active {
+      background-color: #717171;
+    }
+    
+    /* Fading animation */
+    .fade {
+      animation-name: fade;
+      animation-duration: 1.5s;
+    }
+    
+    @keyframes fade {
+      from {opacity: .4} 
+      to {opacity: 1}
+    }
+    
+    /* On smaller screens, decrease text size */
+    @media only screen and (max-width: 300px) {
+      .text {font-size: 11px}
+    }
+     </style>
+</head>
+
+<body>
+
+    <div id="container" >
+        {% block header %}
+        <div id="header">
+            <div id="headerpart1">
+                <center><img src="{% static 'image/yoga3.jpeg' %}" height="100%" width="40%"></center>
+            </div>
+            <div id="headerpart2">
+                <br />
+                <center><h1 style="font-family: 'Times New Roman', Times, serif;">🍃 INNER GLOW OF YOGA 🍃</h1></center>
+            </div>
+        </div>
+        {% endblock %}
+        <div id="nav">
+            {% block menu %}
+            <ul>
+                <li><a href="/index/">Home</a></li>
+                <li><a href="/about/">About</a></li>
+                <li><a href="/courses/">Courses</a></li>
+                <li><a href="/gallery/">Gallery</a></li>
+                <li><a href="/contact/">Contact Us</a></li>
+                <li><a href="/form/">Registration</a></li>
+                <li><a href="/login1/">Login</a></li>
+            </ul>
+            {% endblock %}
+        </div>
+        {% block maincontent %}
+        <div id="content">
+            <br />
+            <br />
+            <div class="slideshow-container">
+
+                <div class="mySlides fade">
+                    <img src="{% static '/image/ankita1.jpg'%}" style="width:100%">
+                </div>
+
+                <div class="mySlides fade">
+                    <img src="{% static 'image/ankita2.jpg' %}" style="width:100%">
+                </div>
+
+                <div class="mySlides fade">
+                    <img src="{% static 'image/ankita3.jpg' %}" style="width:100%">
+                </div>
+
+
+                <div class="mySlides fade">
+                    <img src="{% static 'image/ankita5.jpg' %}" style="width:100%">
+                </div>
+
+                <div class="mySlides fade">
+                    <img src="{% static 'image/ankita6.jpg' %}" style="width:100%">
+                </div>
+
+            </div>
+            <br>
+
+            <div style="text-align:center">
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+
+            <script>
+                let slideIndex = 0;
+                showSlides();
+
+                function showSlides() {
+                    let i;
+                    let slides = document.getElementsByClassName("mySlides");
+                    let dots = document.getElementsByClassName("dot");
+                    for (i = 0; i < slides.length; i++) {
+                        slides[i].style.display = "none";
+                    }
+                    slideIndex++;
+                    if (slideIndex > slides.length) { slideIndex = 1 }
+                    for (i = 0; i < dots.length; i++) {
+                        dots[i].className = dots[i].className.replace(" active", "");
+                    }
+                    slides[slideIndex - 1].style.display = "block";
+                    dots[slideIndex - 1].className += " active";
+                    setTimeout(showSlides, 2000); // Change image every 2 seconds
+                }
+            </script>
+
+            <div id="about">
+                <br />
+                <br />
+                <h1 style="font-family: 'Times New Roman', Times, serif;">About Us:</h1>
+                <br />
+                <P style="font-family: 'Times New Roman', Times, serif;text-align: justify;font-size: medium;">Yoga is essentially a spiritual discipline based on an extremely subtle science, which focuses on
+                    bringing harmony between mind and body. It is an art and scince of healthy living. The word ‘Yoga’
+                    is derived from the Sanskrit root ‘Yuj’, meaning ‘to join’ or ‘to yoke’ or ‘to unite’. As per Yogic
+                    {% comment %} <a href="./about.html">click here</a> {% endcomment %}</P>
+
+            </div>
+        </div>
+        {% endblock %}
+        {% block footer %}
+        <div id="footer">
+            <div id="footerpart1">
+                <div id="map">
+                    <a href="https://www.google.com/maps/place/Nandan+Van+Temple/@22.6965993,75.8757193,20z/data=!4m6!3m5!1s0x3962fce0aaf4279b:0x71efd856f804e3f!8m2!3d22.6962378!4d75.8764761!16s%2Fg%2F11c606qygj?entry=ttu"
+                        target="_main">
+                        <img src="{% static 'image/yogamap1.jpg' %}" height="100%" width="100%" alt="map" />
+                    </a>
+                </div>
+            </div>
+            <div id="footerpart2">
+                <div id="footerpart2a">
+                    <center>
+                        <br />
+                        <h4 style="font-family:'Times New Roman', Times, serif ; color: black;">All right reserved &copy;2024-2025,by THE YOGA JOURNEY</h4>
+                        <br />
+                        <h5 style="font-family:'Times New Roman', Times, serif ; color: black;">Designed by:RAKHI 
+                            & NIKUNJ SEN
+                        </h5>
+                    </center>
+                </div>
+                <div id="footerpart2b">
+                    <div id="whatsapp">
+                        <center>
+                            <a id="whatsapp1" href="" target="_main">
+                                <br />
+                                <img src="{% static 'image/whatsapp.webp' %}" height="50%" width="40%" alt="whatsapp" />
+                            </a>
+                        </center>
+                    </div>
+                    <div id="instagram">
+                        <center>
+                            <a id="instagram1" href="" target="_main">
+                                <br />
+                                <img src="{% static 'image/Instagram.png' %}" height="50%" width="40%"
+                                    alt="instagram" />
+                            </a>
+                        </center>
+                    </div>
+                    <div id="facebook">
+                        <center>
+                            <a>
+                                <br />
+                                <img src="{% static 'image/facebook_5968764.png' %}" height="50%" width="40%"
+                                    alt="facebook" />
+                            </a>
+                        </center>
+                    </div>
+                    <div id="linkedin">
+                        <center>
+                            <a id="linkedin1" href="" target="_main">
+                                <br />
+                                <img src="{% static 'image/linkedin.webp' %}" height="72%" width="50%" alt="linkedin" />
+                            </a>
+                        </center>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        {% endblock %}
+    </div>
+
+</body>
+
+</html>

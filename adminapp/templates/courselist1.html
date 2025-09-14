@@ -1,0 +1,53 @@
+{% extends 'template_master.html'  %}
+{% load static %}
+
+
+<div id="nav">
+    {% block menu %}
+    <ul>
+        <li><a href="/adminhome/" class="current">Home</a></li>
+        <li><a href="/adminhome/courseentry2/">Add Course</a></li>   
+        <li><a href="/adminhome/courselist1/">Course List</a></li>       
+        <li><a href="/adminhome/addbatch/">Add Batch</a></li>
+         
+        <li><a href="/adminhome/batchlist1/">New Batch</a></li>
+        {% comment %} <li><a href="#">Student List</a></li> {% endcomment %}
+        <li class="last"><a href="/adminhome/logout1/">Logout</a></li>
+    </ul>    	
+    {% endblock %}
+    
+</div> 
+
+
+{% block maincontent %}
+<div id="content"  style="font-family: 'Times New Roman', Times, serif; font-size: 20px; ">
+    <center>
+        <br/>
+        <br/>
+        <h1> *** COURSE LIST *** </h1>
+        <br/>
+        <br/>
+        <br/>
+    <table>
+        <tr>
+            <th bgcolor="grey">Course Id</th>
+            <th>Course Name</th>
+            <th bgcolor="grey">Duration</th>
+            <th>Fees</th>
+            <th bgcolor="grey">Course Deatil</th>
+        </tr>
+       
+        {% for x in obj %}
+        <tr>
+            <td bgcolor="grey">{{ x.courseid  }}</td>
+            <td>{{ x.coursename  }}</td>
+            <td bgcolor="grey">{{ x.duration  }}</td>
+            <td>{{ x.fees  }}</td>
+            <td bgcolor="grey">{{ x.coursedetail  }}</td>            
+        </tr>
+        {% endfor %}
+        </table>  
+    </center>              
+    </div>           
+{% endblock %}
+

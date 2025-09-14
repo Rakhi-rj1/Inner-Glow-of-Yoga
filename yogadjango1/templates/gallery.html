@@ -1,0 +1,31 @@
+{% extends 'template_master.html'  %}
+{% load static %}
+{% block maincontent %}
+        <div id="content" style="font-family: 'Times New Roman', Times, serif;font-size: 20px;">
+            <center>
+                <br />
+                <br />
+                <h1>Image Gallary</h1>
+                <br />
+                <br />
+                <div id="gallary_main">
+                    <br />
+                    <div id="gallary_part1">
+                        <br />
+                        <img id="mainimg" src="{% static 'image/ankita2.jpg'%}" height="450" width="800" />
+                        <br />
+                    </div>
+                    <div id="gallary_part2">
+                        <img src="{% static 'image/ankita1.jpg'%}" onmouseenter="changeImage(this.src)" height="150" width="170" />
+                        <img src="{% static 'image/ankita3.jpg'%}" onmouseenter="changeImage(this.src)" height="150" width="170" />
+                        <img src="{% static 'image/ankita5.jpg'%}" onmouseenter="changeImage(this.src)" height="150" width="170" />
+                        <img src="{% static 'image/ankita6.jpg'%}" onmouseenter="changeImage(this.src)" height="150" width="170" />
+                    </div>
+                    <br> <br>
+                    <b><marquee behavior="alternate" direction="" scrollamount="5" style="font-size: 25px; color: 
+                        9CCB9D;" >
+                       Unleash your inner strength</marquee></b>
+                </div>
+            </center>
+        </div>
+      {% endblock %}

@@ -1,0 +1,380 @@
+* {
+    margin: 0px;
+}
+
+#container {
+    height: 100%;
+    width: 80%;
+    margin: 0 8% 0 8%;
+}
+
+#header {
+    height: 13%;
+    background-color: whitesmoke;
+}
+
+#headerpart1 {
+    height: 100%;
+    width: 20%;
+    float: left;
+    background-color: whitesmoke;
+}
+
+#headerpart1 img {
+    mix-blend-mode: multiply;
+}
+
+#headerpart2 {
+    display: inline-block;
+    height: 100%;
+    width: 80%;
+   
+    text-align: center;
+    margin-top: 500px 0px 0px 0px;
+}
+
+#nav {
+    height: 8%;
+    background-color: rgb(55, 125, 119);
+}
+
+#nav ul {
+    list-style: none;
+}
+
+#nav ul li {
+    display: inline-block;
+    color: white;
+    height: 70%;
+    width: 15%;
+    text-align: center;
+    font-weight: bold;
+    padding: 10px 0px 0px 0px;
+}
+
+
+#content {
+    height: 900px;
+    background-color: whitesmoke;
+}
+
+#content1 {
+    height: 450px;
+    background-color: whitesmoke;
+    
+}
+
+#about {
+    height: 200px;
+    width: 100%;
+    background-color: rgb(202, 118, 118);
+    
+}
+
+
+#footer {
+    height: 25%;
+}
+
+#footerpart1 {
+    height: 100%;
+    width: 50%;
+    background-color: rgb(184, 184, 179);
+    float: left;
+}
+
+#footerpart11 {
+    height: 100%;
+    width: 40%;
+    background-color: rgb(184, 184, 179);
+    float: left;
+    margin-left: 119px;
+}
+
+#map {
+    height: 100%;
+    width: 100%;
+}
+
+#footerpart2 {
+    height: 100%;
+    width: 50%;
+    float: left;
+}
+
+#footerpart21 {
+    height: 100%;
+    width: 40%;
+    float: left;
+}
+
+#ape {
+    font-size: large;
+}
+
+#footerpart2a {
+    height: 60%;
+    background-color: rgb(55, 125, 119);
+    color: white;
+}
+
+#footerpart2b {
+    height: 40%;
+    background-color: rgb(55, 125, 119);
+
+}
+
+#footerpart2a1 {
+    height: 60%;
+}
+
+#footerpart2b1 {
+    height: 40%;
+
+}
+
+#whatsapp {
+    height: 100%;
+    width: 25%;
+    float: left;
+}
+
+#instagram {
+    height: 100%;
+    width: 25%;
+    float: left;
+}
+
+#facebook {
+    height: 100%;
+    width: 25%;
+    float: left;
+}
+
+#linkedin {
+    height: 100%;
+    width: 25%;
+    float: left;
+}
+
+#form {
+    height: 600px;
+    background-color: rgb(231, 227, 233);
+}
+
+#box1a {
+    height: 40%;
+    width: 100%;
+}
+
+#box1a h1 {
+    padding: 5px 0 0 0;
+}
+
+#box2a {
+    height: 60%;
+    width: 100%;
+}
+
+#ourteam {
+    height: 10%;
+    width: 100%;
+    float: left;
+}
+
+#photo {
+    height: 90%;
+    width: 100%;
+    float: left;
+}
+
+#photo1 {
+    height: 100%;
+    width: 33%;
+    float: left;
+}
+
+#photo2 {
+    height: 100%;
+    width: 30%;
+    float: left;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    margin: 8px;
+}
+
+#photo3 {
+    height: 100%;
+    width: 33%;
+    float: left;
+}
+
+#courses1a {
+    height: 50%;
+    width: 100%;
+}
+
+#courses2a {
+    height: 50%;
+    width: 100%;
+}
+
+#coursephoto {
+    height: 80%;
+    width: 30%;
+    float: left;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    margin: 8px;
+}
+
+#contactpart1 {
+    height: 15%;
+    width: 100%;
+}
+
+#contactpart2 {
+    height: 85%;
+    width: 100%;
+}
+
+#contactpart21 {
+    height: 100%;
+    width: 50%;
+    float: left;
+}
+
+#address {
+    height: 20%;
+
+}
+
+#addressicon {
+    height: 100%;
+    width: 20%;
+    float: left;
+}
+
+#addressicon img {
+    mix-blend-mode: multiply;
+}
+
+#address1 {
+    height: 100%;
+    width: 80%;
+    float: left;
+
+}
+
+#phone {
+    height: 20%;
+
+}
+
+#phoneicon {
+    height: 100%;
+    width: 20%;
+    float: left;
+}
+
+#phoneicon img {
+    mix-blend-mode: multiply;
+}
+
+#phone1 {
+    height: 100%;
+    width: 80%;
+    float: left;
+
+}
+
+#email {
+    height: 20%;
+
+}
+
+#emailicon {
+    height: 100%;
+    width: 20%;
+    float: left;
+}
+
+#emailicon img {
+    mix-blend-mode: multiply;
+}
+
+#email1 {
+    height: 100%;
+    width: 80%;
+    float: left;
+
+}
+
+#contactpart22 {
+    height: 85%;
+    width: 40%;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    margin: 8px;
+    float: left;
+    margin-left: 30px;
+    margin-top: 20px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Verdana, sans-serif;
+}
+
+.mySlides {
+    display: none;
+}
+
+img {
+    vertical-align: middle;
+}
+
+/* Slideshow container */
+.slideshow-container {
+    max-width: 1000px;
+    position: relative;
+    margin: auto;
+}
+
+/* The dots/bullets/indicators */
+.dot {
+    height: 15px;
+    width: 15px;
+    margin: 0 2px;
+    background-color: #bbb;
+    border-radius: 50%;
+    display: inline-block;
+    transition: background-color 0.6s ease;
+}
+
+.active {
+    background-color: #717171;
+}
+
+/* Fading animation */
+.fade {
+    animation-name: fade;
+    animation-duration: 1.5s;
+}
+
+@keyframes fade {
+    from {
+        opacity: .4
+    }
+
+    to {
+        opacity: 1
+    }
+}
+
+/* On smaller screens, decrease text size */
+@media only screen and (max-width: 300px) {
+    .text {
+        font-size: 11px
+    }
+}
